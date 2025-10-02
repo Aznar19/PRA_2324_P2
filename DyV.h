@@ -21,6 +21,27 @@ int BusquedaBinaria (const T& x, const std::vector<T>& v, int ini, int fin) {
 return -1;
 }
 
+template <typename T>
+int BusquedaBinaria_INV (const T& x, const std::vector<T>& v, int ini, int fin) {
+	while (ini <= fin) {
+		int medio = ini + (fin - ini) / 2;
+
+		if (v[medio] == x) {
+			return medio;
+		}
+
+		if (v[medio] < x) {
+			fin = medio - 1;
+		}
+
+		else {
+			ini = medio + 1:
+		}
+	}
+return -1
+}
+
+
 int main() {
 	std::vector<int> v = {1, 3, 5, 7, 9, 11, 13};
 	int x = 7;
