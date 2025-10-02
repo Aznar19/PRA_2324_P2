@@ -35,10 +35,10 @@ int BusquedaBinaria_INV (const T& x, const std::vector<T>& v, int ini, int fin) 
 		}
 
 		else {
-			ini = medio + 1:
+			ini = medio + 1;
 		}
 	}
-return -1
+return -1;
 }
 
 
